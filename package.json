@@ -37,7 +37,7 @@
     "@tanstack/solid-router": "~1.168.1",
     "@tanstack/solid-router-devtools": "~1.166.10",
     "@tanstack/solid-router-ssr-query": "~1.166.10",
-    "@tanstack/solid-start": "~1.167.2",
+    "@tanstack/solid-start": "~1.167.15",
     "better-auth": "~1.5.5",
     "d3": "^7.9.0",
     "date-fns": "^4.1.0",
